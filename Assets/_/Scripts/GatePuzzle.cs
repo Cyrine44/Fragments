@@ -1,18 +1,17 @@
-using System.Collections;
 using System.Globalization;
 using System.Linq;
 using System.Text;
+using TMPro;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.SceneManagement;
-using TMPro;
+using static Unity.Burst.Intrinsics.X86.Avx;
 
 public class GatePuzzle : MonoBehaviour
 {
     [Header("UI")]
-    public GameObject answerPanel;
-    public TMP_InputField answerInput;
-    public TMP_Text feedbackText;
+    public GameObject RéponsePanel;
+    public TMP_InputField InputField (TMP);
 
     [Header("Puzzle")]
     public string[] validAnswers =
@@ -24,9 +23,7 @@ public class GatePuzzle : MonoBehaviour
     public UnityEvent onCorrectAnswer;           // hook your gate animation here
 
     [Header("Death")]
-    public string deathSceneName = "GameOver";   // must be added in File > Build Settings
-    public float deathDelay = 1.5f;
-    public string wrongAnswerMessage = "Mauvaise rÃ©ponse...";
+    public string deathSceneName = "Game_over"; 
 
     bool solved;
     bool dying;
@@ -46,13 +43,12 @@ public class GatePuzzle : MonoBehaviour
             HidePanel();
     }
 
-    // Call from your collider event: On Trigger Enter
+    // Call from your CES: Invoke Events (on enter)
     public void ShowPanel()
     {
         if (solved || dying || answerPanel.activeSelf) return;
 
         answerPanel.SetActive(true);
-        feedbackText.text = "";
         answerInput.text = "";
         answerInput.ActivateInputField();
 
@@ -61,7 +57,7 @@ public class GatePuzzle : MonoBehaviour
         Time.timeScale = 0f;
     }
 
-    // Call from your collider event: On Trigger Exit
+    // Call from your CES: Invoke Events (on exit), if you have one
     public void HidePanel()
     {
         if (dying || !answerPanel.activeSelf) return;
@@ -72,13 +68,10 @@ public class GatePuzzle : MonoBehaviour
         Time.timeScale = 1f;
     }
 
-    // Also hook this to the Submit button's OnClick
-    public void Submit()
+    void Submit()
     {
-        if (solved || dying) return;
-
         string typed = Normalize(answerInput.text);
-        if (string.IsNullOrEmpty(typed)) return;
+        if (string.IsNullOrEmpty(typed)) return;   // ignore an empty Enter
 
         if (validAnswers.Any(a => Normalize(a) == typed))
         {
@@ -88,18 +81,13 @@ public class GatePuzzle : MonoBehaviour
         }
         else
         {
-            StartCoroutine(DieRoutine());
+            Die();
         }
     }
 
-    IEnumerator DieRoutine()
+    void Die()
     {
         dying = true;
-        feedbackText.text = wrongAnswerMessage;
-        answerInput.interactable = false;
-
-        yield return new WaitForSecondsRealtime(deathDelay);
-
         Time.timeScale = 1f;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
