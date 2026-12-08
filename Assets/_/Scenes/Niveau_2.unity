@@ -23,7 +23,7 @@ RenderSettings:
   m_AmbientSkyColor: {r: 0.212, g: 0.227, b: 0.259, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
-  m_AmbientIntensity: 4.29
+  m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
   m_SkyboxMaterial: {fileID: 2100000, guid: 5ed12809542660446bdbeddf0ef18c41, type: 2}
@@ -37380,7 +37380,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 4.297}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 6, y: 2}
+  m_AnchoredPosition: {x: -23, y: 17}
   m_SizeDelta: {x: 371.3656, y: 344.3438}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &642347509
@@ -37403,7 +37403,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Mon deuxi\xE8me est ce que l'on doit quand on a une dette\n"
+  m_text: "Mon deuxi\xE8me compl\xE8te la phrase :\n Il y a __ sang par terre."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 02bc7fffc7d4ae44889963c6e270a443, type: 2}
   m_sharedMaterial: {fileID: -4598316260255618743, guid: 02bc7fffc7d4ae44889963c6e270a443, type: 2}
@@ -37430,13 +37430,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 23
+  m_fontSizeBase: 23
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -37469,7 +37469,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -36.44182, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -46063,7 +46063,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &767678269
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -76500,7 +76500,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: b4e7d5d14fe00bd4b977595960444bca, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.35
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -102923,8 +102923,11 @@ MonoBehaviour:
   - bout du labyrinthe
   - au bout du labyrinthe
   - le bout du labyrinthe
+  - bou du labyrinthe
+  - boue du labyrinthe
+  - bout du labyrinth
   triggerCubeSuccess: {fileID: 2098931617}
-  deathSceneName: Game_over
+  deathSceneName: Game_over_n2
 --- !u!1001 &1793916916
 PrefabInstance:
   m_ObjectHideFlags: 0
