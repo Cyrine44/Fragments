@@ -41,8 +41,6 @@ public class GatePuzzle : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
             Submit();
-        else if (Input.GetKeyDown(KeyCode.Escape))
-            HidePanel();
     }
 
     
