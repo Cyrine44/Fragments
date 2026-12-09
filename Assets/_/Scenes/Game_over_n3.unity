@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 5ed12809542660446bdbeddf0ef18c41, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -1260,7 +1260,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e251c0abd59ac0f4fa37cad0c0512582, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RestartLevel
-  sceneToLoad: Niveau_2
+  sceneToLoad: Niveau_3
 --- !u!1 &1980795723
 GameObject:
   m_ObjectHideFlags: 0
@@ -1372,8 +1372,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 137}
-  m_SizeDelta: {x: 888.9257, y: 222.2315}
+  m_AnchoredPosition: {x: 0.000015259, y: 124.06}
+  m_SizeDelta: {x: 1102.8081, y: 248.12}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2035640170
 MonoBehaviour:
@@ -1395,7 +1395,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Encore une autre \xE2me perdue."
+  m_text: "Le temps vous a finalement rattrap\xE9."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 16f856107dabd1a4aa68f746846245a8, type: 2}
   m_sharedMaterial: {fileID: 5901964959230923619, guid: 16f856107dabd1a4aa68f746846245a8, type: 2}
