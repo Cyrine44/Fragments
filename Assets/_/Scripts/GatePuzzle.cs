@@ -8,8 +8,8 @@ using TMPro;
 public class GatePuzzle : MonoBehaviour
 {
     [Header("UI")]
-    public GameObject reponsePanel;          // drag: RéponsePanel
-    public TMP_InputField inputField;        // drag: InputField (TMP)
+    public GameObject reponsePanel;
+    public TMP_InputField inputField;
 
     [Header("Puzzle")]
     public string[] validAnswers =
@@ -20,11 +20,11 @@ public class GatePuzzle : MonoBehaviour
     };
 
     [Header("On correct answer")]
-    // A second CES Trigger Cube (disabled at start). Turning it on fires its CES actions.
-    public GameObject triggerCubeSuccess;    // drag: Trigger Cube_success
+    
+    public GameObject triggerCubeSuccess;
 
     [Header("Death")]
-    public string deathSceneName = "Game_over";    // must be added in File > Build Settings
+    public string deathSceneName = "Game_over";
 
     bool solved;
     bool dying;
@@ -45,7 +45,7 @@ public class GatePuzzle : MonoBehaviour
             HidePanel();
     }
 
-    // Call from your CES: Invoke Events (on enter)
+    
     public void ShowPanel()
     {
         if (solved || dying || reponsePanel.activeSelf) return;
@@ -59,7 +59,7 @@ public class GatePuzzle : MonoBehaviour
         Time.timeScale = 0f;
     }
 
-    // Call from your CES: Invoke Events (on exit), if you have one
+   
     public void HidePanel()
     {
         if (dying || !reponsePanel.activeSelf) return;
@@ -78,7 +78,7 @@ public class GatePuzzle : MonoBehaviour
         if (validAnswers.Any(a => Normalize(a) == typed))
         {
             solved = true;
-            HidePanel();                                   // gives time back first
+            HidePanel();                                
             if (triggerCubeSuccess != null) triggerCubeSuccess.SetActive(true);
         }
         else
@@ -96,7 +96,7 @@ public class GatePuzzle : MonoBehaviour
         SceneManager.LoadScene(deathSceneName);
     }
 
-    // Lowercase, trim, strip accents
+    
     string Normalize(string s)
     {
         string decomposed = s.Trim().ToLowerInvariant().Normalize(NormalizationForm.FormD);
