@@ -36,7 +36,7 @@ Plongez dans une expérience horrifique composée de trois niveaux où explorati
  
 - **Genre :** horreur, exploration, énigmes
 - **Plateformes :** Windows (build) et navigateur (WebGL, sur itch.io)
-- **Durée d'une partie :** environ [X] minutes
+- **Durée d'une partie :** environ 10 minutes
  
 ## 🩸 Les trois niveaux
  
