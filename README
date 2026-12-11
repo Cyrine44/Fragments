@@ -91,6 +91,13 @@ Assets/
 └── StreamingAssets/        Vidéo de fin (nécessaire pour la version Web)
 ```
 
+### Scripts
+ 
+| Script | Provenance |
+|---|---|
+| `CountdownTimer.cs`, `OkBye.cs`, `PauseMenu.cs`, `startGame.cs`, `Health.cs`, `jumpsScareUI.cs`, `LumiereVacillante.cs`, `MouseLock.cs`  | Fournis par le cours 582-301 (https://tim-montmorency.com/compendium/582-301-interactivite-ludique/) |
+| `GatePuzzle.cs`, `ObjectCounter.cs`, `RestartLevel.cs`, `PauseExtras.cs`, `TextColorWarning.cs`, `VideoWebGL.cs`, `FadeToWhite.cs`, `CameraBackground.cs` | Écrits avec l'aide de Claude (Anthropic) |
+
 🎨 VISUELS
 
 Synty Studios
