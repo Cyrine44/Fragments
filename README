@@ -6,6 +6,8 @@
 
 Une expérience d'horreur et de survie
 
+**▶ Jouer dans le navigateur : [LIEN ITCH.IO](https://cyrine44.itch.io/fragments)**
+
 Projet réalisé dans le cadre du cours Techniques d'intégration multimédias
 
 Collège Montmorency · 2026
@@ -39,24 +41,69 @@ Le temps est compté ! Vous disposez de seulement 3 minutes pour trouver votre c
 
 Au bout du dernier niveau, une vidéo se déclenche. Un flash blanc envahit l'écran… puis le jour se lève.
 
-🎨 VISUELS
+## Commandes
+ 
+| Action | Touche |
+|---|---|
+| Se déplacer | `W` `A` `S` `D` |
+| Regarder autour | Souris |
+| Courir | `shift` |
+| Sauter | `Espace` |
+| Interagir | `E` |
+| Lampe torche | `F` |
+| Objectifs | `O` |
+| Écrire la réponse de la grille | Taper au clavier puis `Entrée` |
+| Menu pause / reprendre | `Échap` |
+ 
+## Lancer le jeu
+ 
+**Dans le navigateur :** ouvre la page itch.io ci-dessus.
+ 
+**Sur Windows :**
+1. Télécharge le dossier `build-windows`.
+2. Lance `fragments.exe`.
+ 
+## Pour ouvrir le projet
+ 
+- **Moteur :** Unity [6000.x.xx] (Universal Render Pipeline)
+- Clone le dépôt, puis ouvre le dossier avec Unity Hub.
+- Scène de départ : `Assets/_/Scenes/Accueil`
+ 
+### Arborescence
+ 
+```text
+Assets/
+├── _/                      Contenu propre au projet
+│   ├── media/
+│   │   ├── Audio/
+│   │   ├── images/
+│   │   └── vidéos/
+│   ├── Prefabs/
+│   ├── Scenes/             Accueil, Niveau_1, Niveau_2, Niveau_3, Game_over, Game_over_n2, Fin, Crédits
+│   ├── Scripts/
+│   └── UI/
+└── StreamingAssets/        Vidéo de fin (nécessaire pour la version Web)
+```
 
-Un grand merci aux créateurs des ressources visuelles utilisées dans le jeu.
+🎨 VISUELS
 
 Synty Studios
 Kenney
 Sparkling
 Dlgames
 Devtricked
+
 🔊 SON
 
-Les effets sonores proviennent de :
-
 Freesound
+
 🔤 POLICES DE CARACTÈRES
+
 RockSalt
 SimpleElite — Google Fonts
+
 🛠️ OUTILS ET TECHNOLOGIES
+
 Unity — Moteur de jeu
 Starter Assets — Ressources de développement
 CES
